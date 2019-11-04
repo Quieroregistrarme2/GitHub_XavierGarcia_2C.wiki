@@ -10,7 +10,7 @@ Si prefieres ver las novedades de pokemon por tu propia cuenta de dejo aqui la p
 
 Si quieres ver mis pokemon preferidos aqui te dejo un mini listado para que los veas.
 
-[Listado de pokemons interesantes](Listado de pokemons interesantes)
+[Listado de pokemons interesantes](Listado%20de%20pokemons%20interesantes)
 
 ***
 
