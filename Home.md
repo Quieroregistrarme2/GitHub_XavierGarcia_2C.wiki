@@ -1,9 +1,18 @@
 # En esta paguina te muestro un top de 5 gigamax.
 
+***
+
 Si prefieres ver las novedades de pokemon por tu propia cuenta de dejo aqui la paguina oficial.
 
 [Official page: https://swordshield.pokemon.com/es-es/](https://swordshield.pokemon.com/es-es/)
 
+***
+
+Si quieres ver mis pokemon preferidos aqui te dejo un mini listado para que los veas.
+
+[Listado de pokemons interesantes](Listadodepokemonsinteresantes)
+
+***
 
 
 El orden esta de peor a mejor.
