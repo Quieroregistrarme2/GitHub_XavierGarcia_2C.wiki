@@ -1,6 +1,6 @@
-# TOP GIGAMAX
+En esta paguina te muestro un top de 5 gigamax.
 
-Aqui te muestro unos gigamaz que odio y los que me encantan, todos basandome con mi onesta y propia opinion.
+Si prefieres ver las novedades de pokemon por tu propia cuenta de dejo aqui la 
 
 
 
